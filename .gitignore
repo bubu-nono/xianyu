@@ -1,0 +1,84 @@
+# === Maven / Java ===
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+*.swo
+
+# === Node ===
+node_modules/
+dist/
+
+# === H2 Database ===
+*.mv.db
+*.trace.db
+data/
+xianyu-server/data/
+
+# === Build artifacts (static resources) ===
+xianyu-server/src/main/resources/static/assets/
+xianyu-server/src/main/resources/static/index.html
+xianyu-server/qr_status.json
+
+# === Vite temp ===
+*.timestamp-*.mjs
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Env & Secrets ===
+*.env
+*.env.local
+application-local.yml
+application-local.properties
+
+# === Logs ===
+*.log
+logs/
+
+# === Root-level temp/debug scripts ===
+/debug_dir.py
+/fix_avatar_save.py
+/fix_avatar_save2.py
+/fix_final.py
+/fix_iife.py
+/fix_line86.py
+/fix_ordering.py
+/fix_repo.py
+/fix_sync.py
+/fix_sync2.py
+/fix_sync3.py
+/fix_sync4.py
+/fix_sync5.py
+/fix_sync6.py
+/fix_sync7.py
+/fix_v4.py
+/fix_v4b.py
+/test_avatar.py
+/bg_svr.cmd
+/start_server.bat
+/start_svr.hta
+/AGENTS.md
+
+# === Debug images ===
+xianyu-server/src/main/resources/static/*.png
+xianyu-bot/im_page.png
+xianyu-bot/analyze.py
+
+# === Backup files ===
+*.bak
+
+# === Lock files ===
+package-lock.json
